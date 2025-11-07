@@ -1,0 +1,367 @@
+###############################################################################
+#
+# IAR ELF Linker V7.50.2.10312/W32 for ARM                07/Nov/2025  12:32:29
+# Copyright 2007-2015 IAR Systems AB.
+#
+#    Output file  =  
+#        D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Exe\c.out
+#    Map file     =  
+#        D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\List\c.map
+#    Command line =  
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\header.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\main.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\MDR32F9Qx_adc.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\MDR32F9Qx_arinc429r.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\MDR32F9Qx_arinc429t.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\MDR32F9Qx_audio.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\MDR32F9Qx_bkp.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\MDR32F9Qx_can.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\MDR32F9Qx_comp.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\MDR32F9Qx_dac.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\MDR32F9Qx_dma.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\MDR32F9Qx_dsp.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\MDR32F9Qx_ebc.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\MDR32F9Qx_eeprom.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\MDR32F9Qx_eth.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\MDR32F9Qx_i2c.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\MDR32F9Qx_iwdg.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\MDR32F9Qx_keypad.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\MDR32F9Qx_led.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\MDR32F9Qx_mil_std_1553.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\MDR32F9Qx_port.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\MDR32F9Qx_power.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\MDR32F9Qx_rst_clk.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\MDR32F9Qx_sdio.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\MDR32F9Qx_ssp.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\MDR32F9Qx_timer.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\MDR32F9Qx_uart.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\MDR32F9Qx_usb.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\MDR32F9Qx_usb_CDC.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\MDR32F9Qx_usb_device.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\MDR32F9Qx_wwdg.o"
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4
+#        байта\Debug\Obj\startup_MDR1986VE1T.o" "D:\Савельев
+#        М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj\system_MDR1986VE1T.o"
+#        -o "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Exe\c.out"
+#        --redirect _Printf=_PrintfFull --redirect _Scanf=_ScanfFull --map
+#        "D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\List\c.map"
+#        --config "C:\Program Files (x86)\IAR Systems\Embedded Workbench
+#        7.3\arm\config\linker\Milandr\MDR1986VE1\MDR1986VE1.icf" --semihosting
+#        --entry __iar_program_start --vfe
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__SystemLibrary = DLib
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A1":  place at 0x00000000 { ro section .intvec };
+"P1":  place in [from 0x00000000 to 0x0001ffff] { ro };
+"P2":  place in [from 0x20000000 to 0x20007fff] { rw, block CSTACK, block HEAP };
+
+  Section            Kind        Address    Size  Object
+  -------            ----        -------    ----  ------
+"A1":                                       0xc0
+  .intvec            ro code  0x00000000    0xc0  startup_MDR1986VE1T.o [1]
+                            - 0x000000c0    0xc0
+
+"P1":                                     0x12e0
+  .text              ro code  0x000000c0   0x474  MDR32F9Qx_usb_device.o [1]
+  .text              ro code  0x00000534    0xcc  MDR32F9Qx_usb.o [1]
+  .text              ro code  0x00000600   0x388  header.o [1]
+  .text              ro code  0x00000988   0x314  MDR32F9Qx_rst_clk.o [1]
+  .text              ro code  0x00000c9c   0x11c  MDR32F9Qx_port.o [1]
+  .text              ro code  0x00000db8   0x154  MDR32F9Qx_uart.o [1]
+  .text              ro code  0x00000f0c   0x150  MDR32F9Qx_timer.o [1]
+  .text              ro code  0x0000105c    0xae  I32DivModFast.o [4]
+  .text              ro code  0x0000110c     0x2  IntDivZer.o [4]
+  .text              ro code  0x00001110    0xe0  system_MDR1986VE1T.o [1]
+  .text              ro code  0x000011f0    0x3c  zero_init3.o [4]
+  .text              ro code  0x0000122c    0x30  copy_init3.o [4]
+  .text              ro code  0x0000125c    0x28  data_init.o [4]
+  .iar.init_table    const    0x00001284    0x24  - Linker created -
+  .text              ro code  0x000012a8    0x1a  cmain.o [4]
+  .text              ro code  0x000012c2     0x4  low_level_init.o [3]
+  .text              ro code  0x000012c6     0xe  main.o [1]
+  .text              ro code  0x000012d4     0x8  exit.o [3]
+  .text              ro code  0x000012dc     0xa  cexit.o [4]
+  .text              ro code  0x000012e8    0x14  exit.o [5]
+  .text              ro code  0x000012fc    0x10  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x0000130c     0xc  cstartup_M.o [4]
+  Initializer bytes  const    0x00001318     0x8  <for P2-1>
+  .text              ro code  0x00001320     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001324     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001328     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x0000132c     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001330     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001334     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001338     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x0000133c     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001340     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001344     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001348     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x0000134c     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001350     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001354     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001358     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x0000135c     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001360     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001364     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001368     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x0000136c     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001370     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001374     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001378     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x0000137c     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001380     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001384     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001388     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x0000138c     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001390     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001394     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x00001398     0x4  startup_MDR1986VE1T.o [1]
+  .text              ro code  0x0000139c     0x4  startup_MDR1986VE1T.o [1]
+  .rodata            const    0x000013a0     0x0  zero_init3.o [4]
+  .rodata            const    0x000013a0     0x0  copy_init3.o [4]
+                            - 0x000013a0  0x12e0
+
+"P2", part 1 of 3:                           0x8
+  P2-1                        0x20000000     0x5  <Init block>
+    .data            inited   0x20000000     0x4  system_MDR1986VE1T.o [1]
+    .data            inited   0x20000004     0x1  header.o [1]
+                            - 0x20000005     0x5
+
+"P2", part 2 of 3:                        0x1000
+  CSTACK                      0x20000008  0x1000  <Block>
+    CSTACK           uninit   0x20000008  0x1000  <Block tail>
+                            - 0x20001008  0x1000
+
+"P2", part 3 of 3:                         0x1d8
+  .bss               zero     0x20001008   0x100  header.o [1]
+  .bss               zero     0x20001108    0xb0  MDR32F9Qx_usb_device.o [1]
+  .bss               zero     0x200011b8     0xc  MDR32F9Qx_usb_device.o [1]
+  .bss               zero     0x200011c4     0x4  header.o [1]
+  .bss               zero     0x200011c8     0x4  header.o [1]
+  .bss               zero     0x200011cc     0x4  header.o [1]
+  .bss               zero     0x200011d0     0x4  header.o [1]
+  .bss               zero     0x200011d4     0x4  MDR32F9Qx_usb_device.o [1]
+  .bss               zero     0x200011d8     0x2  header.o [1]
+  .bss               zero     0x200011da     0x1  header.o [1]
+  .bss               zero     0x200011db     0x1  header.o [1]
+  .bss               zero     0x200011dc     0x1  header.o [1]
+  .bss               zero     0x200011dd     0x1  header.o [1]
+  .bss               zero     0x200011de     0x1  header.o [1]
+                            - 0x200011df   0x1d7
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address     Size
+          -------     ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x1d7:
+          0x20001008  0x1d7
+
+Copy (__iar_copy_init3)
+    1 source range, total size 0x8 (160% of destination):
+          0x00001318    0x8
+    1 destination range, total size 0x5:
+          0x20000000    0x5
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                  ro code  ro data  rw data
+    ------                  -------  -------  -------
+D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj: [1]
+    MDR32F9Qx_port.o            284
+    MDR32F9Qx_rst_clk.o         788
+    MDR32F9Qx_timer.o           336
+    MDR32F9Qx_uart.o            340
+    MDR32F9Qx_usb.o             204
+    MDR32F9Qx_usb_device.o    1 140               192
+    header.o                    904        1      280
+    main.o                       14
+    startup_MDR1986VE1T.o       336
+    system_MDR1986VE1T.o        224        4        4
+    -------------------------------------------------
+    Total:                    4 570        5      476
+
+command line: [2]
+    -------------------------------------------------
+    Total:
+
+dl6M_tln.a: [3]
+    exit.o                        8
+    low_level_init.o              4
+    -------------------------------------------------
+    Total:                       12
+
+rt6M_tl.a: [4]
+    I32DivModFast.o             174
+    IntDivZer.o                   2
+    cexit.o                      10
+    cmain.o                      26
+    copy_init3.o                 48
+    cstartup_M.o                 12
+    data_init.o                  40
+    zero_init3.o                 60
+    -------------------------------------------------
+    Total:                      372
+
+shb_l.a: [5]
+    exit.o                       20
+    -------------------------------------------------
+    Total:                       20
+
+    Gaps                          6
+    Linker created                        39    4 096
+-----------------------------------------------------
+    Grand Total:              4 980       44    4 572
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                      Address   Size  Type      Object
+-----                      -------   ----  ----      ------
+.iar.init_table$$Base   0x00001284          --   Gb  - Linker created -
+.iar.init_table$$Limit  0x000012a8          --   Gb  - Linker created -
+?main                   0x000012a9         Code  Gb  cmain.o [4]
+CRC_sum                 0x200011dc    0x1  Data  Gb  header.o [1]
+CSTACK$$Base            0x20000008          --   Gb  - Linker created -
+CSTACK$$Limit           0x20001008          --   Gb  - Linker created -
+InitMCU                 0x00000693  0x10a  Code  Gb  header.o [1]
+NVIC_DisableIRQ         0x000000cf    0xe  Code  Lc  MDR32F9Qx_usb_device.o [1]
+NVIC_EnableIRQ          0x00000601    0xe  Code  Lc  header.o [1]
+NVIC_EnableIRQ          0x000000c1    0xe  Code  Lc  MDR32F9Qx_usb_device.o [1]
+NVIC_SetPriority        0x0000060f   0x84  Code  Lc  header.o [1]
+PORT_Init               0x00000c9d  0x116  Code  Gb  MDR32F9Qx_port.o [1]
+RST_CLK_CPU_PLLcmd      0x00000a61   0x1e  Code  Gb  MDR32F9Qx_rst_clk.o [1]
+RST_CLK_CPU_PLLconfig   0x000009f5   0x46  Code  Gb  MDR32F9Qx_rst_clk.o [1]
+RST_CLK_CPU_PLLuse      0x00000a41   0x20  Code  Gb  MDR32F9Qx_rst_clk.o [1]
+RST_CLK_CPUclkPrescaler
+                        0x00000a81   0x14  Code  Gb  MDR32F9Qx_rst_clk.o [1]
+RST_CLK_CPUclkSelection
+                        0x00000a95   0x14  Code  Gb  MDR32F9Qx_rst_clk.o [1]
+RST_CLK_GetClocksFreq   0x00000ad9  0x172  Code  Gb  MDR32F9Qx_rst_clk.o [1]
+RST_CLK_GetFlagStatus   0x00000c4d   0x28  Code  Gb  MDR32F9Qx_rst_clk.o [1]
+RST_CLK_HSEconfig       0x00000989   0x36  Code  Gb  MDR32F9Qx_rst_clk.o [1]
+RST_CLK_HSEstatus       0x000009bf   0x36  Code  Gb  MDR32F9Qx_rst_clk.o [1]
+RST_CLK_PCLKcmd         0x00000ab1   0x20  Code  Gb  MDR32F9Qx_rst_clk.o [1]
+Region$$Table$$Base     0x00001284          --   Gb  - Linker created -
+Region$$Table$$Limit    0x000012a8          --   Gb  - Linker created -
+SystemCoreClock         0x20000000    0x4  Data  Gb  system_MDR1986VE1T.o [1]
+SystemCoreClockUpdate   0x00001111   0x76  Code  Gb  system_MDR1986VE1T.o [1]
+SystemInit              0x00001187   0x40  Code  Gb  system_MDR1986VE1T.o [1]
+TIMER_BRGInit           0x00000fab   0x8e  Code  Gb  MDR32F9Qx_timer.o [1]
+TIMER_ClearFlag         0x00000f8d    0x8  Code  Gb  MDR32F9Qx_timer.o [1]
+TIMER_Cmd               0x00000f73   0x1a  Code  Gb  MDR32F9Qx_timer.o [1]
+TIMER_CntInit           0x00000f0d   0x34  Code  Gb  MDR32F9Qx_timer.o [1]
+TIMER_CntStructInit     0x00000f41   0x32  Code  Gb  MDR32F9Qx_timer.o [1]
+TIMER_ITConfig          0x00000f95   0x16  Code  Gb  MDR32F9Qx_timer.o [1]
+TimeNext                0x200011cc    0x4  Data  Gb  header.o [1]
+TimePrev                0x200011c8    0x4  Data  Gb  header.o [1]
+Timer1Init              0x000007b3   0x54  Code  Gb  header.o [1]
+Timer1MS                0x200011c4    0x4  Data  Gb  header.o [1]
+Timer1_IRQHandler       0x0000079d   0x16  Code  Gb  header.o [1]
+UART2_IRQHandler        0x0000080d  0x10e  Code  Gb  header.o [1]
+UART_BRGInit            0x00000eb5   0x3e  Code  Gb  MDR32F9Qx_uart.o [1]
+UART_Cmd                0x00000e67   0x1c  Code  Gb  MDR32F9Qx_uart.o [1]
+UART_GetFlagStatus      0x00000ea1   0x14  Code  Gb  MDR32F9Qx_uart.o [1]
+UART_ITConfig           0x00000e83   0x18  Code  Gb  MDR32F9Qx_uart.o [1]
+UART_Init               0x00000db9   0xae  Code  Gb  MDR32F9Qx_uart.o [1]
+UART_ReceiveData        0x00000e9b    0x6  Code  Gb  MDR32F9Qx_uart.o [1]
+USB_DeviceContext       0x200011b8    0xc  Data  Gb  MDR32F9Qx_usb_device.o [1]
+USB_DeviceDispatchEvent
+                        0x000004bd   0x66  Code  Gb  MDR32F9Qx_usb_device.o [1]
+USB_DeviceReset         0x000004a7    0xa  Code  Gb  MDR32F9Qx_usb_device.o [1]
+USB_EPContext           0x20001108   0xb0  Data  Gb  MDR32F9Qx_usb_device.o [1]
+USB_EP_Idle             0x000000dd   0x3a  Code  Gb  MDR32F9Qx_usb_device.o [1]
+USB_EP_SetReady         0x00000481   0x26  Code  Lc  MDR32F9Qx_usb_device.o [1]
+USB_EP_Stall            0x00000117   0x3e  Code  Gb  MDR32F9Qx_usb_device.o [1]
+USB_EP_dispatchEvent    0x00000161  0x2a6  Code  Gb  MDR32F9Qx_usb_device.o [1]
+USB_EP_sendInDataPortion
+                        0x00000407   0x76  Code  Lc  MDR32F9Qx_usb_device.o [1]
+USB_GetSEPxCTRL         0x00000535    0xc  Code  Gb  MDR32F9Qx_usb.o [1]
+USB_GetSEPxRXFD         0x0000058f    0xc  Code  Gb  MDR32F9Qx_usb.o [1]
+USB_GetSEPxRXFDC        0x0000059b    0xe  Code  Gb  MDR32F9Qx_usb.o [1]
+USB_GetSEPxSTS          0x00000561    0xe  Code  Gb  MDR32F9Qx_usb.o [1]
+USB_GetSEPxTS           0x0000056f    0xe  Code  Gb  MDR32F9Qx_usb.o [1]
+USB_GetSIS              0x0000057d    0x6  Code  Gb  MDR32F9Qx_usb.o [1]
+USB_IRQHandler          0x0000052d    0x8  Code  Gb  MDR32F9Qx_usb_device.o [1]
+USB_SEPxToggleEPDATASEQ
+                        0x000005d5   0x1c  Code  Gb  MDR32F9Qx_usb.o [1]
+USB_SetSA               0x00000589    0x6  Code  Gb  MDR32F9Qx_usb.o [1]
+USB_SetSEPxCTRL         0x00000541   0x20  Code  Gb  MDR32F9Qx_usb.o [1]
+USB_SetSEPxRXFC         0x000005a9    0xe  Code  Gb  MDR32F9Qx_usb.o [1]
+USB_SetSEPxTXFD         0x000005b9    0xe  Code  Gb  MDR32F9Qx_usb.o [1]
+USB_SetSEPxTXFDC        0x000005c7    0xe  Code  Gb  MDR32F9Qx_usb.o [1]
+USB_SetSIS              0x00000583    0x6  Code  Gb  MDR32F9Qx_usb.o [1]
+__aeabi_idiv0           0x0000110d         Code  Gb  IntDivZer.o [4]
+__aeabi_uidiv           0x0000105d         Code  Gb  I32DivModFast.o [4]
+__aeabi_uidivmod        0x0000105d         Code  Gb  I32DivModFast.o [4]
+__cmain                 0x000012a9         Code  Gb  cmain.o [4]
+__exit                  0x000012e9   0x14  Code  Gb  exit.o [5]
+__iar_copy_init3        0x0000122d   0x30  Code  Gb  copy_init3.o [4]
+__iar_data_init3        0x0000125d   0x28  Code  Gb  data_init.o [4]
+__iar_program_start     0x0000130d         Code  Gb  cstartup_M.o [4]
+__iar_zero_init3        0x000011f1   0x3c  Code  Gb  zero_init3.o [4]
+__low_level_init        0x000012c3    0x4  Code  Gb  low_level_init.o [3]
+__vector_table          0x00000000         Data  Gb  startup_MDR1986VE1T.o [1]
+_call_main              0x000012b5         Code  Gb  cmain.o [4]
+_exit                   0x000012dd         Code  Gb  cexit.o [4]
+_main                   0x000012bf         Code  Gb  cmain.o [4]
+counter_bytes           0x200011d8    0x2  Data  Gb  header.o [1]
+crc_8                   0x00000921   0x26  Code  Gb  header.o [1]
+exit                    0x000012d5    0x8  Code  Gb  exit.o [3]
+flag_start              0x200011db    0x1  Data  Gb  header.o [1]
+four                    0x20000004    0x1  Data  Gb  header.o [1]
+last_elem               0x200011de    0x1  Data  Gb  header.o [1]
+main                    0x000012c7    0xe  Code  Gb  main.o [1]
+res_time                0x200011d0    0x4  Data  Gb  header.o [1]
+shablon                 0x200011da    0x1  Data  Gb  header.o [1]
+work_access             0x200011dd    0x1  Data  Gb  header.o [1]
+
+
+[1] = D:\Савельев М.Е\backup\!Прог\!МОЕ\Железки\4 байта\Debug\Obj
+[2] = command line
+[3] = dl6M_tln.a
+[4] = rt6M_tl.a
+[5] = shb_l.a
+
+  4 980 bytes of readonly  code memory
+     44 bytes of readonly  data memory
+  4 572 bytes of readwrite data memory
+
+Errors: none
+Warnings: none
